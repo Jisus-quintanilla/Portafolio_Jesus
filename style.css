@@ -7,6 +7,43 @@
 
 }
 
+/*Variables*/
+
+:root{
+
+    --color-principal:#198754;
+    --color-fondo:#f4f4f4;
+    --color-navbar:#212529;
+    --color-texto:#333333;
+    --color-blanco:#ffffff;
+
+    --spacing-sm:10px;
+    --spacing-md:20px;
+    --spacing-lg:40px;
+
+}
+
+
+/*border-box*/
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+body{
+
+    background:var(--color-fondo);
+
+    color:var(--color-texto);
+
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
 
 *{
 
@@ -26,10 +63,171 @@ body{
 
 }
 
+
 .navbar{
 
-    background:var(--negro);
+    background:var(--color-navbar);
 
     box-shadow:0 3px 10px rgba(0,0,0,.25);
+
+}
+
+.navbar-brand{
+
+    font-size:1.5rem;
+
+    font-weight:bold;
+
+}
+
+.nav-link{
+
+    transition:.3s;
+
+}
+
+.nav-link:hover{
+
+    color:var(--color-principal);
+
+}
+
+
+/*Presentación*/
+
+header{
+
+    padding-top:70px;
+
+    padding-bottom:70px;
+
+}
+
+
+.perfil{
+
+    max-width:300px;
+
+    border:5px solid var(--color-principal);
+
+    transition:.4s;
+
+}
+
+.perfil:hover{
+
+    transform:scale(1.03);
+
+}
+
+
+h2{
+
+    color:var(--color-principal);
+
+    margin-bottom:var(--spacing-md);
+
+}
+
+
+/*Tarjetas*/
+
+.card{
+
+    border:none;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    transition:transform .3s ease, box-shadow .3s ease;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 12px 25px rgba(0,0,0,.25);
+
+}
+
+/* Para cuando agregue las imagenes de las Tarjetas*/
+
+.card-img-top{
+
+    height:220px;
+
+    object-fit:cover;
+
+}
+
+
+/*Botones*/
+
+.btn{
+
+    border-radius:10px;
+
+    transition:.3s;
+
+}
+
+.btn-success:hover{
+
+    transform:scale(1.03);
+
+}
+
+
+/*Footer*/
+
+footer{
+
+    margin-top:60px;
+
+}
+
+footer a{
+
+    text-decoration:none;
+
+}
+
+footer a:hover{
+
+    color:white;
+
+}
+
+
+/*Responsive*/
+
+@media (max-width:768px){
+
+    header{
+
+        text-align:center;
+
+    }
+
+    .perfil{
+
+        margin-bottom:30px;
+
+    }
+
+    .navbar-brand{
+
+        font-size:1.3rem;
+
+    }
+
+}
+
+/*Para que el movimiento sea sueve*/
+html{
+
+    scroll-behavior:smooth;
 
 }
