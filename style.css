@@ -1,0 +1,35 @@
+:root{
+
+    --verde:#198754;
+    --negro:#212529;
+    --gris:#f8f9fa;
+    --blanco:#ffffff;
+
+}
+
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+body{
+
+    background:var(--gris);
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    color:#333;
+
+}
+
+.navbar{
+
+    background:var(--negro);
+
+    box-shadow:0 3px 10px rgba(0,0,0,.25);
+
+}
