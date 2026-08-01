@@ -231,3 +231,71 @@ html{
     scroll-behavior:smooth;
 
 }
+
+/*Para mejorar un poco los botones visulmente*/
+
+.btn-success{
+
+    background:var(--color-principal);
+
+    border:none;
+
+}
+
+.btn-success:hover{
+
+    background:#157347;
+
+}
+
+
+/*Para separar las secciones a la misma distancia*/
+
+section{
+
+    padding-top:70px;
+
+    padding-bottom:70px;
+
+}
+
+
+/*Para verme mas guapo de lo que estoy en la foto (solo agrega una sombra verde algo suave)*/
+
+.perfil{
+
+    max-width:300px;
+
+    border:5px solid var(--color-principal);
+
+    box-shadow:0 0 20px rgba(25,135,84,.25);
+
+    transition:.4s;
+
+}
+
+
+/*Para que los nombres de los proyectos tengan el mismo color*/
+
+.card-title{
+
+    color:var(--color-principal);
+
+    font-weight:bold;
+
+}
+
+
+/*Para los botones, solo se resalta cuando paso el mouse por encima*/
+
+.badge{
+
+    transition:.3s;
+
+}
+
+.badge:hover{
+
+    transform:scale(1.08);
+
+}
