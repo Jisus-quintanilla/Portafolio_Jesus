@@ -25,81 +25,123 @@
 
 <!-- Aqui cominezo mi proyecto -->
 
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+<body>
 
-    <div class="container">
 
-        <a class="navbar-brand fw-bold" href="#">
-            Jesús Quinta
-        </a>
+    <!-- Barra de navegación-->
 
-        <button class="navbar-toggler"
-                type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#menuPrincipal"
-                aria-controls="menuPrincipal"
-                aria-expanded="false"
-                aria-label="Mostrar menú">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
 
-            <span class="navbar-toggler-icon"></span>
+        <div class="container">
 
-        </button>
+            <a class="navbar-brand fw-bold" href="#">
+                Portafolio
+            </a>
 
-        <div class="collapse navbar-collapse"
-             id="menuPrincipal">
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menu">
 
-            <ul class="navbar-nav ms-auto">
+                <span class="navbar-toggler-icon"></span>
 
-                <li class="nav-item">
-                    <a class="nav-link" href="#inicio">
-                        Inicio
-                    </a>
-                </li>
+            </button>
 
-                <li class="nav-item">
-                    <a class="nav-link" href="#biografia">
-                        Biografía
-                    </a>
-                </li>
+            <div class="collapse navbar-collapse"
+                 id="menu">
 
-                <li class="nav-item">
-                    <a class="nav-link" href="#habilidades">
-                        Habilidades
-                    </a>
-                </li>
+                <ul class="navbar-nav ms-auto">
 
-                <li class="nav-item">
-                    <a class="nav-link" href="#proyectos">
-                        Proyectos
-                    </a>
-                </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">Inicio</a>
+                    </li>
 
-                <li class="nav-item">
-                    <a class="nav-link" href="#vision">
-                        Visión
-                    </a>
-                </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#biografia">Biografía</a>
+                    </li>
 
-                <li class="nav-item">
-                    <a class="nav-link" href="#contacto">
-                        Contacto
-                    </a>
-                </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#habilidades">Habilidades</a>
+                    </li>
 
-            </ul>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#proyectos">Proyectos</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#vision">Visión</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+
+                </ul>
+
+            </div>
 
         </div>
 
-    </div>
-
-</nav>
+    </nav>
 
 
-<body>
 
-    <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Presentación -->
+
+    <header id="inicio" class="container py-5">
+
+        <div class="row align-items-center">
+
+            <!-- Foto -->
+
+            <div class="col-md-4 text-center">
+
+                <img src="img/Perfil.jpeg"
+                     alt="Fotografía de Jesús Quinta"
+                     class="img-fluid rounded-circle shadow">
+
+            </div>
+
+
+            <!-- Información -->
+
+            <div class="col-md-8">
+
+                <h1 class="fw-bold">
+                    Jesús Quinta
+                </h1>
+
+                <h4 class="text-success">
+                    Estudiante de Ingeniería en Sistemas
+                </h4>
+
+                <p class="lead">
+                    Universidad Mariano Gálvez de Guatemala
+                </p>
+
+                <p>
+
+                    Me gusta el desarrollo de software y hardware,
+                    así como la robótica, y busco aprender nuevas
+                    tecnologías para crear soluciones útiles y eficientes.
+
+                </p>
+
+                <a href="#biografia"
+                   class="btn btn-success">
+
+                    Conóceme
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
 
 </body>
+
+
 
 </html>
